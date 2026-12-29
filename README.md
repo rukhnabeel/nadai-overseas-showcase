@@ -1,126 +1,205 @@
-# Nadia Overseas Consultants
+<div align="center">
 
-A multilingual overseas recruitment platform, candidate application portal, and custom operations dashboard built to connect skilled Indian workers with verified employers across Dubai and the Gulf.
+<h1>Nadia Overseas Consultants</h1>
 
-**Live Demo:** [https://nadiaoverseas.com](https://nadiaoverseas.com)
+<p><b>A multilingual Gulf job portal, online applicant desk, and private hiring dashboard — built to turn scattered WhatsApp chats into structured hires.</b></p>
 
-![Nadia Overseas Consultants Homepage](./screenshots/home-desktop.png)
+<p>
+  <a href="https://nadiaoverseas.com"><img src="https://img.shields.io/badge/Live_Demo-nadiaoverseas.com-1E293B?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://altdelever.store"><img src="https://img.shields.io/badge/Hire_Me-Alt%2BDelever-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Hire Me" /></a>
+</p>
 
-> **Note:** Source code is private. Demo data is shown in screenshots.
+<br />
 
----
+<img src="./assets/banner.png" alt="Nadia Overseas Consultants desktop and mobile showcase" width="100%" />
 
-## Overview
+<br />
 
-### The Client
-**Nadia Overseas Consultants** is an international manpower consultancy based in India and Dubai (UAE) that recruits skilled construction, MEP, driving, hospitality, and facility-management professionals for employers across the GCC region.
+<sub><i>Source code is private. Demo data is shown in screenshots and walkthrough.</i></sub>
 
-### The Business Problem
-Blue-collar and technical candidates searching for overseas jobs often face confusing websites, language barriers, unverified agents, and slow paper-based application processes. At the same time, recruitment coordinators struggle with scattered WhatsApp messages, missing CVs, and manual follow-ups when tracking candidate applications and employer manpower demands.
-
-### The Solution
-I designed and built a fast, mobile-first web platform and private management portal tailored specifically for overseas recruitment:
-- **Accessible in 3 Languages:** Job seekers can browse openings, read requirements, and apply comfortably in **English**, **Hindi**, or **Urdu** (with full Right-to-Left layout support).
-- **Direct Digital Pipeline:** Candidates submit structured trade profiles and upload their CV/documents online, while Gulf employers submit bulk manpower requisitions in under two minutes.
-- **Unified Operations Dashboard:** Staff manage live job openings, review incoming leads with timestamps and downloadable CVs, publish announcements, and export records for interviews—all in one place.
+</div>
 
 ---
 
-## Key Features
+## 🎬 Quick Walkthrough
 
-- **Multilingual & RTL Experience (EN / HI / UR):** Automatic locale routing and translated navigation, job cards, forms, and legal pages so workers and families can read terms clearly in their preferred language.
-- **Dubai & Gulf Job Discovery:** Dedicated Dubai category hub plus a filterable job directory by country, trade, and salary range, complete with shift hours, contract length, and accommodation/food/ticket benefits.
-- **Frictionless Candidate Applications:** Guided application form with client- and server-side validation, spam protection, and secure CV/passport/photo file uploads stored for authorized staff review.
-- **B2B Employer & Partner Portals:** Dedicated intake flows for international companies requesting Indian workforce batches and partner agencies registering for trade-test collaboration.
-- **AI Virtual Counselor (`Nadia AI`):** Built-in multilingual chat assistant powered by Google Gemini to answer candidate questions on available trades, visa steps, and office support around the clock.
-- **Mobile-First Conversion Bar:** Thumb-friendly sticky mobile action bar giving job seekers one-tap access to **Apply Now** and **WhatsApp** from any page.
-- **Protected Management CMS & Lead CRM:** Two-factor (email OTP) authenticated dashboard for posting and editing job vacancies, reviewing candidate applications and uploaded documents, exporting CSV reports, and updating announcements, FAQs, reels, and fraud alerts.
-- **Search Engine Ready (Technical SEO):** Server-rendered pages with per-page canonical URLs, `hreflang` alternates (`en`, `hi`, `ur`), Open Graph social previews, structured `JobPosting` schema, and a dynamic XML sitemap.
+<div align="center">
+  <img src="./assets/demo.gif" alt="Interactive walkthrough: Home, Urdu RTL toggle, job filtering, and candidate apply form" width="100%" />
+  <br />
+  <sub>Home → Urdu RTL switch → Country & trade filter → Candidate application form (dummy data, not submitted)</sub>
+</div>
 
 ---
 
-## Screenshots Gallery
+## 📖 The Story
 
-### 1. Home & Trust Overview (Desktop)
-![Nadia Overseas Desktop Homepage](./screenshots/home-desktop.png)
-*Clean above-the-fold hero showcasing regional coverage, quick application buttons, key credibility highlights, and the integrated AI counselor.*
-
-### 2. Full Urdu Right-to-Left (RTL) Localization
-![Urdu RTL Homepage View](./screenshots/multilingual-urdu.png)
-*Complete Urdu translation with mirrored Right-to-Left layout across the navigation bar, hero section, stats, and call-to-action controls.*
-
-### 3. Category-Wise Dubai Jobs Hub
-![Dubai Jobs by Category](./screenshots/dubai-jobs-hub.png)
-*Structured breakdown of high-demand Dubai trades showing clear salary ranges, duty hours, education notes, and seat counts.*
-
-### 4. Filterable Gulf Jobs Directory
-![Filterable Gulf Jobs Directory](./screenshots/jobs-directory.png)
-*Multi-filter job search allowing candidates to narrow verified GCC openings by country, trade category, salary bracket, or employer.*
-
-### 5. Candidate Application & CV Upload Form
-![Candidate Online Application Form](./screenshots/candidate-apply-form.png)
-*Simple candidate intake form collecting trade, experience, passport status, consent, and optional CV/biodata attachments.*
-
-### 6. Employer Manpower Requisition Portal
-![Gulf Employer Requisition Form](./screenshots/employer-requisition-form.png)
-*B2B hiring request portal enabling international employers to specify worker counts, required trades, benefits, and project timelines.*
-
-### 7. Mobile Experience with Sticky Quick-Apply Bar
-![Mobile Responsive View](./screenshots/mobile-home.png)
-*Optimized mobile layout designed for smartphone visitors, featuring a persistent bottom bar for instant online applications or WhatsApp outreach.*
-
-### 8. Staff Overview Dashboard (Demo / Empty Local Store)
-![Staff Overview Dashboard](./screenshots/admin-dashboard.png)
-*Private management dashboard centralizing candidate counters, open vacancies, employer requests, CMS shortcuts, and recent activity tracking.*
-
-### 9. Job Vacancies Management CMS (Sample Catalog)
-![Jobs Management CMS](./screenshots/admin-jobs-cms.png)
-*Internal vacancy manager allowing staff to search listings by country or status, create new postings, and display employer names and benefits.*
-
-### 10. Candidate Pipeline View (Demo / Empty Local Store)
-![Candidate Applications Pipeline](./screenshots/admin-applications.png)
-*Protected applicant review workspace with trade/status filters, timestamped submissions, document inspection, and CSV export.*
+<table>
+  <thead>
+    <tr>
+      <th width="33%">😩 Problem</th>
+      <th width="33%">🛠️ What I Built</th>
+      <th width="33%">🎉 Outcome</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Skilled tradespeople struggled with English-only portals and fake agents, while coordinators juggled CVs across chats.</td>
+      <td>A trilingual recruitment site with guided online applications, employer request forms, an AI helper, and an OTP-secured staff dashboard.</td>
+      <td>Candidates browse and apply in their own language on any phone, and staff review timestamped leads and CVs from one workspace.</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
-## Tech Stack
+## ✨ Key Features
 
-- **Frontend & Full-Stack Framework:** Next.js 14 (App Router), React 18, TypeScript
-- **Styling & UI Icons:** Tailwind CSS, Lucide React
-- **Internationalization:** `next-intl` (English, Hindi, and Urdu with RTL support)
-- **Forms & Validation:** React Hook Form, Zod, and custom server-side input & file sanitization
-- **Edge Hosting & Storage:** Cloudflare Workers (`@opennextjs/cloudflare`, Wrangler) and Cloudflare KV (job listings, leads, and uploaded candidate files)
-- **CMS & Notifications:** Firebase Firestore REST integration, Nodemailer (SMTP alerts & 2FA OTP delivery)
-- **AI Assistant:** Google Gemini API (`gemini-2.5-flash` / fallback model chain)
-
----
-
-## My Role & What I Delivered
-
-Working end-to-end as the solo full-stack developer and technical architect, I delivered:
-1. **Product UX & Responsive Interface:** Built the public website, trade-category landing pages, multi-language switcher, and mobile conversion flows from scratch.
-2. **Backend APIs & Document Handling:** Engineered validated form submission endpoints, rate-limited APIs, secure file validation, and authenticated document retrieval.
-3. **Private Staff Portal & CMS:** Built the two-factor protected operations dashboard covering vacancy management, candidate/employer/inquiry pipelines, CSV export, and dynamic content controls.
-4. **Edge Deployment & SEO Architecture:** Configured Cloudflare Workers deployment via OpenNext, fixed multilingual canonicals and `hreflang` tags, and set up dynamic sitemaps and structured data.
-
----
-
-## Challenges & How I Solved Them
-
-- **Challenge 1: Keeping pages fast and SEO-friendly across 3 languages (including RTL Urdu)**
-  - *Solution:* Implemented a shared server-side metadata helper with per-locale self-referencing canonicals, `hreflang` alternates, and dynamic XML sitemap generation while separating client-only form components behind server-rendered layouts.
-- **Challenge 2: Securing candidate document uploads on edge infrastructure**
-  - *Solution:* Added strict file extension, double-extension, MIME-type, and file-size checks before writing candidate CVs and documents to private Cloudflare KV storage, served exclusively through authenticated staff endpoints.
-- **Challenge 3: Protecting staff operations without sacrificing deployment portability**
-  - *Solution:* Built stateless HMAC-SHA256 session cookies combined with email-delivered 6-digit OTP verification, per-IP rate limiting, honeypot fields, and crawler-blocking response headers.
-
----
-
-## Contact
-
-Built by **Rukh Nabeel** — **Alt+Delever**  
-Website: [https://altdelever.store](https://altdelever.store)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>🌐 3-Language & RTL Ready</b><br />
+      Seamless English, Hindi, and right-to-left Urdu support across every page.
+    </td>
+    <td width="33%" valign="top">
+      <b>🔍 Smart Job Directory</b><br />
+      Filter openings by country, trade, and salary with clear shift and housing details.
+    </td>
+    <td width="33%" valign="top">
+      <b>📄 Direct CV Uploads</b><br />
+      Simple candidate form with validated resume, passport, and photo uploads.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <b>🏢 Employer Intake Desk</b><br />
+      Dedicated requisition form so Gulf companies can request worker batches fast.
+    </td>
+    <td width="33%" valign="top">
+      <b>🤖 Nadia AI Assistant</b><br />
+      Always-on virtual counselor answering trade, visa, and application questions.
+    </td>
+    <td width="33%" valign="top">
+      <b>🔐 Two-Factor Staff CRM</b><br />
+      OTP-protected panel to post vacancies, download CVs, and export CSV lists.
+    </td>
+  </tr>
+</table>
 
 ---
 
-*Note: Source code is private. Demo data is shown in screenshots.*
+## 🖼️ Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/dubai-jobs-hub.png" alt="Dubai Jobs by Category" width="100%" /><br />
+      <sub><b>Category-Wise Dubai Hub</b> — Clear pay &amp; duty hours</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/multilingual-urdu.png" alt="Urdu RTL Homepage" width="100%" /><br />
+      <sub><b>Urdu RTL Experience</b> — Full mirrored layout</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/candidate-apply-form.png" alt="Candidate Application Form" width="100%" /><br />
+      <sub><b>Candidate Apply Form</b> — Guided CV upload</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/employer-requisition-form.png" alt="Employer Manpower Requisition Form" width="100%" /><br />
+      <sub><b>Employer Requisition</b> — Bulk hiring intake</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>👀 Peek inside the admin panel</b></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="33%" align="center" valign="top">
+        <img src="./screenshots/admin-dashboard.png" alt="Admin Master Overview" width="100%" /><br />
+        <sub><b>Overview</b> — Live counters &amp; shortcuts</sub>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <img src="./screenshots/admin-jobs-cms.png" alt="Manage Jobs CMS" width="100%" /><br />
+        <sub><b>Vacancies CMS</b> — Instant edits &amp; sync</sub>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <img src="./screenshots/admin-applications.png" alt="Candidate Applications Pipeline" width="100%" /><br />
+        <sub><b>Lead Pipeline</b> — Filters &amp; CSV export</sub>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<details>
+  <summary><b>📱 More desktop &amp; mobile screens</b></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="33%" align="center" valign="top">
+        <img src="./screenshots/home-desktop.png" alt="Desktop Homepage" width="100%" /><br />
+        <sub><b>Desktop Home</b> — Hero &amp; trust bar</sub>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <img src="./screenshots/jobs-directory.png" alt="Gulf Jobs Directory" width="100%" /><br />
+        <sub><b>Jobs Directory</b> — Multi-filter search</sub>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <img src="./screenshots/mobile-home.png" alt="Mobile Home View" width="100%" /><br />
+        <sub><b>Mobile View</b> — Sticky Apply &amp; WhatsApp bar</sub>
+      </td>
+    </tr>
+  </table>
+</details>
+
+---
+
+## 🔄 How Leads Flow
+
+```mermaid
+flowchart LR
+    A["Candidate Applies (Web Form + CV)"] --> B["Staff Dashboard (Verified & Stored)"]
+    B --> C["Staff Follows Up (Shortlist & Export)"]
+```
+
+---
+
+## 🧰 Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js_14-1F2937?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 14" />
+  <img src="https://img.shields.io/badge/React_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 18" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/next--intl-4F46E5?style=for-the-badge" alt="next-intl" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Cloudflare_KV-F6821F?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare KV" />
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+</p>
+
+<details>
+  <summary><b>🧩 Challenges &amp; How I Solved Them</b></summary>
+  <ul>
+    <li><b>Multilingual SEO &amp; RTL at the edge:</b> Built a shared metadata helper for per-language canonicals, <code>hreflang</code> alternates, and dynamic XML sitemaps across English, Hindi, and Urdu.</li>
+    <li><b>Safe document uploads without a public bucket:</b> Validated file extensions, double extensions, and MIME types on upload before saving CVs privately in Cloudflare KV behind authenticated staff endpoints.</li>
+    <li><b>Zero-bloat admin security:</b> Paired HMAC-signed session cookies with 6-digit email OTP verification, IP rate limiting, and honeypot form protection.</li>
+  </ul>
+</details>
+
+---
+
+<div align="center">
+
+### Want something like this?
+
+I design and build fast, high-converting web apps and custom business portals.
+
+<a href="https://altdelever.store"><img src="https://img.shields.io/badge/Work_With_Rukh_Nabeel-Alt%2BDelever-1E293B?style=for-the-badge&logo=safari&logoColor=white" alt="Alt+Delever" /></a>
+
+**[altdelever.store](https://altdelever.store)**
+
+</div>
